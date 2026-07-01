@@ -2,14 +2,14 @@
 
 # Data Analytics Skills for Claude
 
-**31 portable AI-powered skills that turn Claude into a hands-on analytics partner**
+**39 portable AI-powered skills that turn Claude into a hands-on analytics partner**
 
 *No setup required · Works for any company or industry*
 
 <br>
 
-[![](https://img.shields.io/badge/31_Skills-4a9eed?style=for-the-badge)](./README.md#-skill-categories)&nbsp;
-[![](https://img.shields.io/badge/6_Categories-8b5cf6?style=for-the-badge)](./README.md#-skill-categories)&nbsp;
+[![](https://img.shields.io/badge/39_Skills-4a9eed?style=for-the-badge)](./README.md#-skill-categories)&nbsp;
+[![](https://img.shields.io/badge/8_Categories-8b5cf6?style=for-the-badge)](./README.md#-skill-categories)&nbsp;
 [![](https://img.shields.io/badge/Zero_Setup-22c55e?style=for-the-badge)](./README.md#-quick-start)&nbsp;
 [![](https://img.shields.io/badge/Any_Industry-f59e0b?style=for-the-badge)](./README.md#why-these-skills-are-different)
 
@@ -132,7 +132,7 @@ Each skill asks targeted questions to gather exactly what it needs, then execute
 </details>
 
 <details>
-<summary><b>⚙️ 06 &nbsp;·&nbsp; Workflow Optimization</b> &nbsp;&nbsp; <code>4 skills</code></summary>
+<summary><b>⚙️ 06 &nbsp;·&nbsp; Workflow Optimization</b> &nbsp;&nbsp; <code>6 skills</code></summary>
 <br>
 
 *Work smarter across every project.*
@@ -143,6 +143,34 @@ Each skill asks targeted questions to gather exactly what it needs, then execute
 | **[context-packager](06-workflow-optimization/context-packager/)** | Package context efficiently for AI-assisted analysis |
 | **[peer-review-template](06-workflow-optimization/peer-review-template/)** | Structured peer review checklist for analytical work |
 | **[analysis-retrospective](06-workflow-optimization/analysis-retrospective/)** | Post-analysis learning and process improvement |
+| **[requesting-analysis-review](06-workflow-optimization/requesting-analysis-review/)** | Request fresh-eyes review of analysis work with precisely scoped context |
+| **[receiving-analysis-feedback](06-workflow-optimization/receiving-analysis-feedback/)** | Evaluate incoming feedback with technical rigor before implementing |
+
+</details>
+
+<details>
+<summary><b>🔬 07 &nbsp;·&nbsp; Scientific Data Analysis</b> &nbsp;&nbsp; <code>1 skill</code></summary>
+<br>
+
+*EDA for scientific file formats — chemistry, genomics, imaging, spectroscopy.*
+
+| Skill | What it does |
+|-------|-------------|
+| **[exploratory-data-analysis](07-scientific-data-analysis/exploratory-data-analysis/)** | Detect scientific file format and profile it with format-appropriate checks |
+
+</details>
+
+<details>
+<summary><b>📦 08 &nbsp;·&nbsp; Deliverable Formats</b> &nbsp;&nbsp; <code>3 skills</code></summary>
+<br>
+
+*Turn analysis into polished Office deliverables.*
+
+| Skill | What it does |
+|-------|-------------|
+| **[spreadsheet-report-builder](08-deliverable-formats/spreadsheet-report-builder/)** | Formula-driven, color-coded Excel workbook generation |
+| **[word-report-builder](08-deliverable-formats/word-report-builder/)** | Polished Word reports with real headings, lists, and tables |
+| **[slide-deck-builder](08-deliverable-formats/slide-deck-builder/)** | Presentation decks with a committed palette and per-slide visuals |
 
 </details>
 

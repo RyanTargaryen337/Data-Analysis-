@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A library of 31 reusable analytical skill definitions for Claude, organized into 6 categories. Skills are Markdown-based instruction sets with optional Python utilities. This is a documentation + reference library, not a deployable application.
+A library of 39 reusable analytical skill definitions for Claude, organized into 8 categories. Skills are Markdown-based instruction sets with optional Python utilities. This is a documentation + reference library, not a deployable application.
 
 ## Validation
 
@@ -44,7 +44,9 @@ python 03-data-analysis-investigation/ab-test-analysis/scripts/ab_test_analyzer.
 | 03 | data-analysis-investigation | cohort-analysis, segmentation-analysis, funnel-analysis, time-series-analysis, root-cause-investigation, ab-test-analysis, business-metrics-calculator |
 | 04 | data-storytelling-visualization | insight-synthesis, visualization-builder, executive-summary-generator, dashboard-specification, data-narrative-builder |
 | 05 | stakeholder-communication | technical-to-business-translator, stakeholder-requirements-gathering, analysis-qa-checklist, methodology-explainer, impact-quantification |
-| 06 | workflow-optimization | analysis-planning, context-packager, peer-review-template, analysis-retrospective |
+| 06 | workflow-optimization | analysis-planning, context-packager, peer-review-template, analysis-retrospective, requesting-analysis-review, receiving-analysis-feedback |
+| 07 | scientific-data-analysis | exploratory-data-analysis |
+| 08 | deliverable-formats | spreadsheet-report-builder, word-report-builder, slide-deck-builder |
 
 ### Common skill chains
 

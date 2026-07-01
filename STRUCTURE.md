@@ -75,23 +75,37 @@ Every skill lives inside its category folder. Most skills follow this full layou
 | methodology-explainer | — | ✓ | ✓ |
 | impact-quantification | ✓ | ✓ | ✓ |
 
-### 06-workflow-optimization/ — 4 skills
+### 06-workflow-optimization/ — 6 skills
 | Skill | scripts | references | assets |
 |-------|:-------:|:----------:|:------:|
 | analysis-planning | — | ✓ | ✓ |
 | context-packager | ✓ | ✓ | ✓ |
 | peer-review-template | — | ✓ | ✓ |
 | analysis-retrospective | — | ✓ | ✓ |
+| requesting-analysis-review | — | ✓ | ✓ |
+| receiving-analysis-feedback | — | ✓ | ✓ |
+
+### 07-scientific-data-analysis/ — 1 skill
+| Skill | scripts | references | assets |
+|-------|:-------:|:----------:|:------:|
+| exploratory-data-analysis | ✓ | ✓ | ✓ |
+
+### 08-deliverable-formats/ — 3 skills
+| Skill | scripts | references | assets |
+|-------|:-------:|:----------:|:------:|
+| spreadsheet-report-builder | ✓ | ✓ | ✓ |
+| word-report-builder | ✓ | ✓ | ✓ |
+| slide-deck-builder | ✓ | ✓ | ✓ |
 
 ## Summary Statistics
 
 | | Count |
 |-|------:|
-| Total skills | 31 |
-| Categories | 6 |
-| Skills with scripts | 19 |
-| Skills with references | 29 |
-| Skills with assets | 29 |
+| Total skills | 39 |
+| Categories | 8 |
+| Skills with scripts | 23 |
+| Skills with references | 35 |
+| Skills with assets | 35 |
 
 ## Adding Company-Specific Content
 
